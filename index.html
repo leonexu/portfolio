@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>你的名字 · 作品集</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== 顶部导航：点击后跳到下方对应版块 ===== -->
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="nav-brand" href="#top">你的名字</a>
+      <nav class="nav-links">
+        <a href="#about">自我介绍</a>
+        <a href="#projects">项目</a>
+        <a href="#skills">技术</a>
+        <a href="#contact">联系方式</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ===== 版块 1：一句话介绍我自己 =====
+         把「你的名字」和下面那句话换成你自己的。 -->
+    <section id="about" class="section hero">
+      <h1 class="hero-title">你好，我是<span class="accent-text">「你的名字」</span></h1>
+      <p class="hero-text">
+        一个正在学习编程的独立开发者，希望用作品证明自己。
+      </p>
+    </section>
+
+    <!-- ===== 版块 2：我的项目 =====
+         每个 <article> 是一个项目。复制一个 <article> 就能添加更多项目。
+         把标题、简介、技术和链接换成你自己的。 -->
+    <section id="projects" class="section">
+      <h2 class="section-title">我的项目</h2>
+
+      <div class="projects">
+        <article class="card">
+          <h3 class="card-title">作品集网站</h3>
+          <p class="card-text">就是你现在看到的这个网站，用来展示我的项目和经历。</p>
+          <p class="card-tags">HTML · CSS · JavaScript</p>
+          <a class="card-link" href="#" target="_blank">项目链接 / 演示地址 →</a>
+        </article>
+
+        <article class="card">
+          <h3 class="card-title">学习打卡小工具</h3>
+          <p class="card-text">一个记录每天学习目标的小工具，帮助自己养成持续学习的习惯。</p>
+          <p class="card-tags">HTML · CSS · JavaScript</p>
+          <a class="card-link" href="#" target="_blank">项目链接 / 演示地址 →</a>
+        </article>
+
+        <article class="card">
+          <h3 class="card-title">AI 助手网页</h3>
+          <p class="card-text">一个网页版 AI 助手，可以输入问题并得到回答，练习前端交互。</p>
+          <p class="card-tags">HTML · CSS · JavaScript</p>
+          <a class="card-link" href="#" target="_blank">项目链接 / 演示地址 →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== 版块 3：我会的技术 =====
+         在 <ul> 里添加 / 删除 <li>，即可增删技术项。 -->
+    <section id="skills" class="section">
+      <h2 class="section-title">我会的技术</h2>
+
+      <ul class="tag-list">
+        <li class="tag">HTML</li>
+        <li class="tag">CSS</li>
+        <li class="tag">JavaScript</li>
+        <li class="tag">Git</li>
+      </ul>
+    </section>
+
+    <!-- ===== 版块 4：联系方式 =====
+         把下面的占位邮箱换成真实信息。需要添加更多联系方式，复制一个 <li> 即可。 -->
+    <section id="contact" class="section">
+      <h2 class="section-title">联系方式</h2>
+
+      <ul class="contact-list">
+        <li class="contact-item">
+          <span class="contact-label">邮箱</span>
+          <a href="mailto:hello@example.com">hello@example.com</a>
+        </li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> 你的名字 · 作品集</p>
+  </footer>
+
+  <script>
+    // 自动把页脚年份更新为当前年份，不用手动改。
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
